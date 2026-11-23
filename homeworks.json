@@ -34,5 +34,19 @@
     "message": "@everyone\n\nAhojte, domáca úloha na pondelok prepísať do zošita [funkcie](https://github.com/SpsKnSK/api/blob/main/Lessons_sk/11_functions_sk.md#%EF%B8%8F-funkcie) od *Čo to je?* až po *Metafora* (vrátane).\n\nPrajem krásny zvyšok týždňa :sparkles:",
     "sent_at": "2026-11-23T21:16:30+00:00",
     "discord_message_id": "1574534129771483146"
+  },
+  {
+    "id": "hu-lambda-2026-11-30-1815",
+    "language": "HU",
+    "send_at": "2026-11-30T18:15:00+01:00",
+    "status": "pending",
+    "message": "@everyone\n\nSziasztok! A hétfői választható házi a [lambda függvényekről](https://github.com/SpsKnSK/api/blob/main/Lessons_hu/11_lambda_functions_hu.md) szól. Ha van kedvetek, írjátok le a füzetbe a bevezetőt a *Mi az?* résztől a *Metaforáig* (és igen, azt is).\n\nSzép hetet! :sparkles:"
+  },
+  {
+    "id": "sk-lambda-2026-11-30-1815",
+    "language": "SK",
+    "send_at": "2026-11-30T18:15:00+01:00",
+    "status": "pending",
+    "message": "@everyone\n\nAhojte! Pondelková dobrovoľná domáca úloha je o [lambda funkciách](https://github.com/SpsKnSK/api/blob/main/Lessons_sk/11_lambda_functions_sk.md). Ak máte chuť, prepíšte si do zošita úvod od časti *Čo to je?* až po *Metaforu* (vrátane).\n\nPrajem vám pekný týždeň! :sparkles:"
   }
 ]
