@@ -30,7 +30,9 @@
     "id": "sk-functions-2026-11-23-1900",
     "language": "SK",
     "send_at": "2026-11-23T19:00:00+01:00",
-    "status": "pending",
-    "message": "@everyone\n\nAhojte, domáca úloha na pondelok prepísať do zošita [funkcie](https://github.com/SpsKnSK/api/blob/main/Lessons_sk/11_functions_sk.md#%EF%B8%8F-funkcie) od *Čo to je?* až po *Metafora* (vrátane).\n\nPrajem krásny zvyšok týždňa :sparkles:"
+    "status": "sent",
+    "message": "@everyone\n\nAhojte, domáca úloha na pondelok prepísať do zošita [funkcie](https://github.com/SpsKnSK/api/blob/main/Lessons_sk/11_functions_sk.md#%EF%B8%8F-funkcie) od *Čo to je?* až po *Metafora* (vrátane).\n\nPrajem krásny zvyšok týždňa :sparkles:",
+    "sent_at": "2026-11-23T21:16:30+00:00",
+    "discord_message_id": "1574534129771483146"
   }
 ]
