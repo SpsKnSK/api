@@ -21,8 +21,10 @@
     "id": "hu-functions-2026-11-23-1900",
     "language": "HU",
     "send_at": "2026-11-23T19:00:00+01:00",
-    "status": "pending",
-    "message": "@everyone\n\nSzerbusztok, a hétfői házi feladat [függvények](https://github.com/SpsKnSK/api/blob/main/Lessons_hu/11_functions_hu.md#%EF%B8%8F-f%C3%BCggv%C3%A9nyek) a *Mi az?*-tól a *Metafora*-ig (és igen, azt is).\n\nTovábbi szép hetet :sparkles:"
+    "status": "sent",
+    "message": "@everyone\n\nSzerbusztok, a hétfői házi feladat [függvények](https://github.com/SpsKnSK/api/blob/main/Lessons_hu/11_functions_hu.md#%EF%B8%8F-f%C3%BCggv%C3%A9nyek) a *Mi az?*-tól a *Metafora*-ig (és igen, azt is).\n\nTovábbi szép hetet :sparkles:",
+    "sent_at": "2026-11-23T21:16:28+00:00",
+    "discord_message_id": "1574534121772941394"
   },
   {
     "id": "sk-functions-2026-11-23-1900",
