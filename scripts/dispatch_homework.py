@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Send due HU/SK homework through Discord webhooks.
+"""Send due HU/SK messages through channel-specific Discord webhooks.
 
 The queue lives on the homework-scheduler branch, separately from this script.
 All send_at values must include an explicit UTC offset (e.g. +01:00).
@@ -108,9 +108,13 @@ def main() -> None:
         language = str(item.get("language", "")).upper()
         if language not in ("HU", "SK"):
             raise ValueError(f"Invalid language for homework {item['id']}: {language}")
-        webhook = os.environ.get(f"DISCORD_WEBHOOK_URL_{language}", "")
+        channel = item.get("channel", "homework")
+        if channel not in ("homework", "general", "fun"):
+            raise ValueError(f"Invalid channel for homework {item['id']}: {channel}")
+        secret = f"DISCORD_WEBHOOK_URL_{channel.upper()}_{language}"
+        webhook = os.environ.get(secret, "")
         if not webhook.startswith("https://"):
-            raise RuntimeError(f"Missing DISCORD_WEBHOOK_URL_{language} secret")
+            raise RuntimeError(f"Missing {secret} secret")
 
         message = item.get("message")
         if not isinstance(message, str):
@@ -123,7 +127,7 @@ def main() -> None:
             item["discord_message_id"] = discord_id
 
         persist(queue_file, items, str(item["id"]))
-        print(f"Sent homework {item['id']} to {language} Discord channel.")
+        print(f"Sent homework {item['id']} to {language} Discord channel ({channel}).")
 
 
 if __name__ == "__main__":
