@@ -58,13 +58,15 @@
     "language": "HU",
     "send_at": "2026-12-25T10:00:00+01:00",
     "status": "pending",
-    "message": "@everyone\n\nSziasztok! Még egyszer kellemes karácsonyi ünnepeket kívánok! :sparkles:\n\nFeltételezem, hogy a következő három hét a pihenésről és a kajáról szól majd. Szánjatok néha egy kis időt a testi-szellemi izmok mozgatására is: olvassatok, tanuljatok valami újat, találkozzatok a barátaitokkal. Már napi pár perc is csodákra képes.\n\nHa mindezen örömök közepette ellenállhatatlan vágyat éreztek a programozásra (ugye, ki nem? :D), gyertek gyakorolni a [Python Missionsbe](https://python-missions.weedyperch.chatgpt.site/)."
+    "message": "@everyone\n\nSziasztok! Még egyszer kellemes karácsonyi ünnepeket kívánok! :sparkles:\n\nFeltételezem, hogy a következő három hét a pihenésről és a kajáról szól majd. Szánjatok néha egy kis időt a testi-szellemi izmok mozgatására is: olvassatok, tanuljatok valami újat, találkozzatok a barátaitokkal. Már napi pár perc is csodákra képes.\n\nHa mindezen örömök közepette ellenállhatatlan vágyat éreztek a programozásra (ugye, ki nem? :D), gyertek gyakorolni a [Python Missionsbe](https://python-missions.weedyperch.chatgpt.site/).",
+    "channel": "general"
   },
   {
     "id": "sk-python-missions-2026-12-25-1000",
     "language": "SK",
     "send_at": "2026-12-25T10:00:00+01:00",
     "status": "pending",
-    "message": "@everyone\n\nAhojte! Ešte raz vám prajem krásne vianočné sviatky! :sparkles:\n\nPredpokladám, že najbližšie tri týždne budú hlavne o oddychu a jedle. Nájdite si občas chvíľu aj na rozhýbanie tela a mysle: čítajte, naučte sa niečo nové alebo sa stretnite s kamarátmi. Aj pár minút denne dokáže zázraky.\n\nAk vás pri tom všetkom prepadne neodolateľná chuť programovať (veď koho nie? :D ), príďte si to precvičiť na [Python Missions](https://python-missions.weedyperch.chatgpt.site/)."
+    "message": "@everyone\n\nAhojte! Ešte raz vám prajem krásne vianočné sviatky! :sparkles:\n\nPredpokladám, že najbližšie tri týždne budú hlavne o oddychu a jedle. Nájdite si občas chvíľu aj na rozhýbanie tela a mysle: čítajte, naučte sa niečo nové alebo sa stretnite s kamarátmi. Aj pár minút denne dokáže zázraky.\n\nAk vás pri tom všetkom prepadne neodolateľná chuť programovať (veď koho nie? :D ), príďte si to precvičiť na [Python Missions](https://python-missions.weedyperch.chatgpt.site/).",
+    "channel": "general"
   }
 ]
