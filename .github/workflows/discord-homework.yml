@@ -32,6 +32,10 @@ jobs:
 
       - name: Dispatch due messages to Discord
         env:
-          DISCORD_WEBHOOK_URL_HU: ${{ secrets.DISCORD_WEBHOOK_URL_HU }}
-          DISCORD_WEBHOOK_URL_SK: ${{ secrets.DISCORD_WEBHOOK_URL_SK }}
+          DISCORD_WEBHOOK_URL_HOMEWORK_HU: ${{ secrets.DISCORD_WEBHOOK_URL_HOMEWORK_HU }}
+          DISCORD_WEBHOOK_URL_HOMEWORK_SK: ${{ secrets.DISCORD_WEBHOOK_URL_HOMEWORK_SK }}
+          DISCORD_WEBHOOK_URL_GENERAL_HU: ${{ secrets.DISCORD_WEBHOOK_URL_GENERAL_HU }}
+          DISCORD_WEBHOOK_URL_GENERAL_SK: ${{ secrets.DISCORD_WEBHOOK_URL_GENERAL_SK }}
+          DISCORD_WEBHOOK_URL_FUN_HU: ${{ secrets.DISCORD_WEBHOOK_URL_FUN_HU }}
+          DISCORD_WEBHOOK_URL_FUN_SK: ${{ secrets.DISCORD_WEBHOOK_URL_FUN_SK }}
         run: python3 app/scripts/dispatch_homework.py queue/homeworks.json
