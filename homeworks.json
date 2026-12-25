@@ -57,9 +57,11 @@
     "id": "hu-python-missions-2026-12-25-1000",
     "language": "HU",
     "send_at": "2026-12-25T10:00:00+01:00",
-    "status": "pending",
+    "status": "sent",
     "message": "@everyone\n\nSziasztok! Még egyszer kellemes karácsonyi ünnepeket kívánok! :sparkles:\n\nFeltételezem, hogy a következő három hét a pihenésről és a kajáról szól majd. Szánjatok néha egy kis időt a testi-szellemi izmok mozgatására is: olvassatok, tanuljatok valami újat, találkozzatok a barátaitokkal. Már napi pár perc is csodákra képes.\n\nHa mindezen örömök közepette ellenállhatatlan vágyat éreztek a programozásra (ugye, ki nem? :D), gyertek gyakorolni a [Python Missionsbe](https://python-missions.weedyperch.chatgpt.site/).",
-    "channel": "general"
+    "channel": "general",
+    "sent_at": "2026-12-25T13:37:42+00:00",
+    "discord_message_id": "1586015080208662548"
   },
   {
     "id": "sk-python-missions-2026-12-25-1000",
