@@ -67,8 +67,10 @@
     "id": "sk-python-missions-2026-12-25-1000",
     "language": "SK",
     "send_at": "2026-12-25T10:00:00+01:00",
-    "status": "pending",
+    "status": "sent",
     "message": "@everyone\n\nAhojte! Ešte raz vám prajem krásne vianočné sviatky! :sparkles:\n\nPredpokladám, že najbližšie tri týždne budú hlavne o oddychu a jedle. Nájdite si občas chvíľu aj na rozhýbanie tela a mysle: čítajte, naučte sa niečo nové alebo sa stretnite s kamarátmi. Aj pár minút denne dokáže zázraky.\n\nAk vás pri tom všetkom prepadne neodolateľná chuť programovať (veď koho nie? :D ), príďte si to precvičiť na [Python Missions](https://python-missions.weedyperch.chatgpt.site/).",
-    "channel": "general"
+    "channel": "general",
+    "sent_at": "2026-12-25T13:37:44+00:00",
+    "discord_message_id": "1586015088077181151"
   }
 ]
