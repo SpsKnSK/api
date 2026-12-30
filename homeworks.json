@@ -79,7 +79,7 @@
     "send_at": "2027-01-01T15:00:00+01:00",
     "status": "pending",
     "channel": "general",
-    "message": "@everyone\n\nSziasztok! Kellemes ünnepeket! A jókívánságom kicsit összekeveredett. Futtassátok le, ha kíváncsiak vagytok rá! :)\n\n```py\ndef new_year_message(words):\n    order = [2, 0, 3, 1]\n    message = \"\"\n    for index in order:\n        message += words[index] + \" \"\n    return message.strip()\n\nwords = [\"sikerekben gazdag,\", \"új évet!\",\n         \"Boldog,\", \"bugokban szegény\"]\nyear = 2026\nyear += 1\n\nprint(year)\nprint(new_year_message(words))\n```"
+    "message": "@everyone\n\nSziasztok! Az újévi jókívánságaim elkeveredtek. Ha kíváncsiak vagytok rájuk, futtassátok le!\n\n```py\ndef new_year_message(words):\n    order = [2, 0, 3, 1]\n    message = \"\"\n    for index in order:\n        message += words[index] + \" \"\n    return message.strip()\n\nwords = [\"sikerekben gazdag,\", \"új évet!\",\n         \"Boldog,\", \"bugokban szegény\"]\nyear = 2026\nyear += 1\n\nprint(year)\nprint(new_year_message(words))\n```"
   },
   {
     "id": "sk-new-year-2027-01-01-1500",
@@ -87,6 +87,6 @@
     "send_at": "2027-01-01T15:00:00+01:00",
     "status": "pending",
     "channel": "general",
-    "message": "@everyone\n\nAhojte! Prajem vám príjemné sviatky! Moje novoročné prianie sa trochu pomiešalo. Ak ste zvedaví, spustite si tento kód! :)\n\n```py\ndef new_year_message(words):\n    order = [2, 0, 3, 1]\n    message = \"\"\n    for index in order:\n        message += words[index] + \" \"\n    return message.strip()\n\nwords = [\"nový rok\", \"a s minimom bugov!\",\n         \"Šťastný\", \"plný úspechov\"]\nyear = 2026\nyear += 1\n\nprint(year)\nprint(new_year_message(words))\n```"
+    "message": "@everyone\n\nAhojte! Moje novoročné priania sa pomiešali. Ak ste na ne zvedaví, spustite tento kód!\n\n```py\ndef new_year_message(words):\n    order = [2, 0, 3, 1]\n    message = \"\"\n    for index in order:\n        message += words[index] + \" \"\n    return message.strip()\n\nwords = [\"nový rok\", \"a s minimom bugov!\",\n         \"Šťastný\", \"plný úspechov\"]\nyear = 2026\nyear += 1\n\nprint(year)\nprint(new_year_message(words))\n```"
   }
 ]
