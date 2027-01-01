@@ -77,9 +77,11 @@
     "id": "hu-new-year-2027-01-01-1500",
     "language": "HU",
     "send_at": "2027-01-01T15:00:00+01:00",
-    "status": "pending",
+    "status": "sent",
     "channel": "general",
-    "message": "@everyone\n\nSziasztok! Az újévi jókívánságaim elkeveredtek. Ha kíváncsiak vagytok rájuk, futtassátok le!\n\n```py\ndef new_year_message(words):\n    order = [2, 0, 3, 1]\n    message = \"\"\n    for index in order:\n        message += words[index] + \" \"\n    return message.strip()\n\nwords = [\"sikerekben gazdag,\", \"új évet!\",\n         \"Boldog,\", \"bugokban szegény\"]\nyear = 2026\nyear += 1\n\nprint(year)\nprint(new_year_message(words))\n```"
+    "message": "@everyone\n\nSziasztok! Az újévi jókívánságaim elkeveredtek. Ha kíváncsiak vagytok rájuk, futtassátok le!\n\n```py\ndef new_year_message(words):\n    order = [2, 0, 3, 1]\n    message = \"\"\n    for index in order:\n        message += words[index] + \" \"\n    return message.strip()\n\nwords = [\"sikerekben gazdag,\", \"új évet!\",\n         \"Boldog,\", \"bugokban szegény\"]\nyear = 2026\nyear += 1\n\nprint(year)\nprint(new_year_message(words))\n```",
+    "sent_at": "2027-01-01T16:41:03+00:00",
+    "discord_message_id": "1588597937049436293"
   },
   {
     "id": "sk-new-year-2027-01-01-1500",
